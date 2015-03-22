@@ -11,3 +11,7 @@ Welcome to the supersonic_combustion wiki!
 3. Geometry information
 
     Geometry information consists of two main data: coordinate and gradients.
+
+4. Input/Output file
+
+    This program imports or exports several files. These are configuration file, geometry file and result file. Configuration file is in ascii format, while geometry and result file are in binary format. Geometry file can be made by auxilary program, and result file can be converted into vtm format for post-process, e.g. readable from Paraview. 
